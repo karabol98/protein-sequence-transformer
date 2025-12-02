@@ -1,0 +1,31 @@
+# --- Python & System Junk ---
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.idea/
+.DS_Store
+venv/
+env/
+
+# --- Large Data Files (Κράτα τους φακέλους αλλά όχι τα βαριά αρχεία) ---
+data/*.csv
+data/*.fasta
+data/*.fastq
+data/*.gz
+data/*.zip
+data/*.txt
+
+# --- Trained Models (Weights) ---
+models/*.pth
+models/*.pt
+models/*.h5
+models/*.ckpt
+models/*.bin
+
+# --- Logs & Outputs ---
+logs/
+outputs/
+*.log
+*.png
+*.jpg
